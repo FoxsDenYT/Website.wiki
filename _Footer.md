@@ -1,1 +1,1 @@
-_[back to site](https://foxsden.is-a.dev/) • [youtube](http://youtube.com/@FoxsDen)_
+_[back to site](https://foxsden.is-a.dev/) • [youtube](http://youtube.com/@FoxsDen) • [fourms](https://github.com/FoxsDenYT/foxsdenyt.github.io/discussions)_
