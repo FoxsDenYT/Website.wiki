@@ -1,4 +1,3 @@
-# Workstations.
 ( pile of poo guide, the higher the worse ) 
 ## Main workstation - HP Probook 430 G8
 
