@@ -32,7 +32,7 @@ weak as piss. breaks easily.
 
 super strong!
 
-# Home Server - Pi4B
+## Home Server - Pi4B
 
 **OS**: Raspbian Lite
 
