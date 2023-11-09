@@ -63,5 +63,3 @@ Comments:
 Acer Swift of some kind
 cant be bothered to check specs.
 Runs my OBS, another Node-Red, Electron app for the UI, Audio Relay & Bluetooth audio reciever (To send audio to android tablet that is hooked upto old panasonic speakers)
-
-Comments are here: https://github.com/FoxsDenYT/Website/discussions/2
