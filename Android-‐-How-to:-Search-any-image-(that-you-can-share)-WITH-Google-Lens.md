@@ -1,3 +1,5 @@
+<img height="50" src="https://github.com/FoxsDenYT/Website/raw/gh-pages/button_comments.png?raw=true">
+
 1. Open the Play Store and install Google Lens
 
 <img height=500 src="https://github.com/FoxsDenYT/Website/assets/47910472/8ca78ca9-e979-4280-9355-62642c6bd066"></img>
