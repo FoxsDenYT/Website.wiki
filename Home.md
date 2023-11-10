@@ -10,4 +10,4 @@
 
 So, if you're as passionate about these topics as I am, or if you're just curious, grab a virtual seat and join the discussion. Let's learn, share, and have a blast together!
 
-**Stay Tuned:** Subscribe to my youtube,  or follow the forum for the latest updates. I can't wait to share my thoughts, findings, and excitement with all of you.
+**Stay Tuned:** Subscribe to my youtube, or follow the forum for the latest updates. I can't wait to share my thoughts, findings, and excitement with all of you.
